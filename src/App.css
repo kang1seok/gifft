@@ -1,0 +1,5 @@
+/* App specific styles can be added here if needed, but mostly using Tailwind utility classes */
+
+.pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+}

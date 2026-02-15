@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 소프트 럭셔리 팔레트 */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    /* 더 세련된 샴페인 로즈 톤 */
+    --primary: 343 85% 65%;
+    --primary-foreground: 355 100% 99%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 10%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 45%;
+
+    --accent: 343 85% 96%;
+    --accent-foreground: 343 85% 45%;
+
+    --border: 240 6% 93%;
+    --input: 240 6% 93%;
+    --ring: 343 85% 65%;
+
+    --radius: 3rem;
+    /* 더욱 둥글게 변경 */
+  }
+
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
+
+    --primary: 343 85% 65%;
+    --primary-foreground: 343 85% 10%;
+
+    --secondary: 240 4% 12%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 4% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 343 85% 15%;
+    --accent-foreground: 343 85% 85%;
+
+    --border: 240 4% 15%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family: 'Pretendard Variable', 'Pretendard', -apple-system, sans-serif;
+    overscroll-behavior-y: none;
+    /* 모바일 바운스 방지 */
+  }
+}
+
+/* 프리미엄 블러 효과 */
+.glass {
+  @apply bg-white/70 dark:bg-black/70 backdrop-blur-2xl;
+}
+
+/* 터치 피드백 애니메이션 */
+.active-push {
+  @apply active:scale-[0.96] transition-transform duration-200;
+}
